@@ -1,0 +1,13 @@
+# WPSD-Tool - Development Log
+# Modul: WPSD - Gateway Tool
+
+[2026-12-19] - Version 0.9.2 Beta (Rollout & Sync)
+- Hotspot wpsd-03 per scp auf aktuellen Release-Stand v0.9.2 Beta (SHA256 verifiziert) aktualisiert.
+- 03:00-Uhr-Cronjob (/etc/cron.d/dmr-chk) und .bashrc-Alert-Hook 1:1 von wpsd-12 auf wpsd-03 übernommen.
+- Dezember-Log auf wpsd-12 geprüft (Wächter-Restore erfolgreich verifiziert; kosmetischer Präfix-Fund in Block 2 notiert).
+
+[2026-11-02] - Version 0.9.2 Beta (System-Sync)
+- Lokales Git-Repository mit GitHub (origin) synchronisiert.
+- Modulspezifisches dev-log.txt unter docs/ initialisiert.
+- Versions-Tags (v0.9.1-beta / v0.9.2) lokal verifiziert.
+- Vorbereitung für kommende Code-Änderungen auf Basis der neuen Master-Regel (git_dev_regel_2026_11_01).
